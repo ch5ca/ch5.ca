@@ -1,0 +1,7 @@
+# https://ch5.ca/robots.txt
+# All crawlers, including AI and answer-engine crawlers, are welcome.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ch5.ca/sitemap.xml

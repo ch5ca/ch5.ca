@@ -1,0 +1,21 @@
+# CH5 Consulting Inc.
+
+> CH5 Consulting Inc. is a DevOps consulting company that helps startups and enterprises scale their DevOps workflows, infrastructure automation, CI/CD pipelines, and cloud platforms.
+
+## Pages
+
+- [CH5 Consulting Inc.](https://ch5.ca/): Homepage with services, company overview, FAQ and contact information.
+
+## Services
+
+- CI/CD Automation: GitHub Actions, Jenkins, Buildkite, GitOps and automated releases.
+- Containerization & Kubernetes: Docker, Kubernetes, Amazon EKS, Helm, Kustomize, ArgoCD.
+- Infrastructure Automation: Terraform, Ansible, Packer, legacy system migration.
+- Cloud & Cost Optimization: AWS migrations, multi-account setups, EC2 to Graviton, Spot instances.
+- Observability & Security: Prometheus, Grafana, CloudWatch, OpenTelemetry, PKI and TLS automation.
+- Linux Automation & Support: Ansible provisioning, server hardening, health checks.
+
+## Contact
+
+- Email: info@ch5.ca
+- Schedule a 30-minute meeting: https://calendly.com/ch5-devops/30min
